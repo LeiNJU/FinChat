@@ -1,0 +1,31 @@
+# Part 1
+cd "D:\CUHK\Course\5660 Agentic AI for Business and FinTech\Group Project\finchat-demo 2\nanobot-main-5660"
+.venv\Scripts\nanobot gateway
+
+# Part 2
+cd "D:\CUHK\Course\5660 Agentic AI for Business and FinTech\Group Project\finchat-demo 2\nanobot-main-5660\webui"
+npx vite
+
+# Part 3
+http://127.0.0.1:5173
+
+# Part 4 
+What can you do? Please introduce your main FinChat demo capabilities in three areas: market intelligence, portfolio risk analysis, and rebalancing strategy.
+
+# Part 5
+Analyze the Shanghai Composite Index over the last month. Please identify the main trend, key support levels, key resistance levels, and trading implications.
+
+# Part 6
+Analyze my current portfolio risk exposure, especially the concentration risk in technology stocks.
+
+# Part 7
+The market is experiencing a technology stock pullback. Please design a portfolio rebalancing strategy to reduce risk. Compare at least three options and explain the trade-offs.
+
+# Part 8
+I choose the hedging strategy. Please run the risk checks and compliance checks, then simulate the execution in demo mode only. Do not place any real trades.
+
+Confirmed. Please execute the hedge simulation in demo mode only.
+
+# Part 9
+Give me a quick analysis of Kweichow Moutai, stock code 600519.SH. Please include recent price movement, valuation indicators, major risks, and whether it fits a defensive portfolio allocation.
+

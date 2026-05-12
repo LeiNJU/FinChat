@@ -1,0 +1,172 @@
+ 
+Slide 1: Title & Introduction
+Time: 45 seconds
+"Hi everyone! We are Team Hachimi, and today we’re excited to present our project for the HKMA Agentic AI Competition 2026. My name is [Your Name], and I’m joined by my teammates Wu Siyuan, Feng Yuxiang, and Lei Qingyuan.
+Our project is called FinChat. We aren't just building another chatbot; we are redefining financial services through something called Autonomous Agent Orchestration. Our goal is simple: to empower regular users with AI agents that don’t just talk, but actually execute financial decisions for them."
+ 
+Slide 2: The Problem Statement
+Time: 1 minute
+"So, what’s the problem we’re solving? In digital finance today, there is a massive 'Execution Gap'.
+First, there’s Information Overload. Markets produce petabytes of data daily, leaving retail investors drowning in info but starving for actual insights. As we like to say: 'Data abundance does not equal decision clarity'.
+Second, current 'chatbots' are too passive. They can tell you the stock price, but they can't buy it for you. Conversation without execution is essentially zero value for a busy user.
+Finally, sophisticated strategies like portfolio hedging are still 'elite finance for the elite few'. Traditional AI can’t close the loop on operations—and that’s the missing link we want to provide."
+ 
+Slide 3: Solution Overview
+Time: 1 minute
+"That brings us to FinChat. We’ve moved from conversation to execution.
+FinChat is an agent-centric platform. It doesn't just answer questions; it orchestrates a team of AI agents that can perceive the market, reason through problems, and take action.
+Our core philosophy follows three steps:
+1. Intent Recognition: It understands your goals in plain English.
+2. Agent Orchestration: It coordinates specialized agents to plan a strategy.
+3. Verified Execution: It turns those plans into secure, compliant actions.
+The big differentiator here is the Agentic Workflow—it’s reasoning plus action, not just a simple GPT response."
+ 
+Slide 4: Core Innovation (The Three Agents)
+Time: 1.5 minutes
+"How does this actually work? We use a Multi-Agent Synergy Framework with three specialists:
+The Planner Agent (The Brain): This agent handles real-time market intelligence. It uses RAG (Retrieval-Augmented Generation) to stay context-aware, scanning news, SEC filings, and even social media sentiment with sub-second latency. It sees what humans miss in the noise.
+The Market Analyst Agent (The Eyes): This is our portfolio optimization engine. It uses 'ReAct' logic—reasoning plus acting—to formulate strategies based on your specific risk tolerance and ESG preferences. It even runs Monte Carlo simulations to validate its ideas.
+The Executor Agent (The Hands): This is the secure transaction handler. It connects directly to your bank or brokerage via APIs, manages orders using smart algorithms, and keeps a full audit trail for compliance."
+
+ 
+Slide 5: Architecture & Safeguards
+Time: 1 minute
+"If you look at our architecture diagram, you can see how this loop works.
+A user says, 'Protect my portfolio from a tech dip'. The Orchestrator breaks this down for the Planner, Analyst, and Executor.
+But here is the most important part: the Safeguard & Compliance Layer. Every proposed action goes through a Compliance Guard Agent that checks against HKMA guidelines and uses symbolic logic to prevent 'AI hallucinations'. For high-value transactions, we always require Human-in-the-Loop (HITL) confirmation. The AI helps, but the user is always in the driver’s seat."
+ 
+Slide 6: Use Case Scenario
+Time: 1.5 minutes
+"Let's look at a real-world example: Real-time Wealth Rebalancing.
+Imagine the market opens and the NASDAQ is down 4.2%. The user tells FinChat: 'Protect my portfolio'.
+In less than 500 milliseconds, the system analyzes the exposure. It finds, for example, a 35% tech allocation with heavy concentration in Nvidia and Apple.
+Then, it simulates strategies. It might suggest reducing tech holdings or, in this case, Option B: hedging with 'QQQ puts' for a small cost.
+Once the user selects the hedge, the system verifies risk limits and executes the trade. The entire process—from the user's thought to the executed hedge—takes under 3 minutes. That is institutional-grade speed for a retail investor."
+ 
+Slide 7: Impacts & Community
+Time: 1 minute
+"Our mission is to democratize professional wealth management.
+We are focusing on Financial Inclusion. Usually, these tools are for high-net-worth individuals, but with FinChat, there is a $0 minimum account balance. Whether you are a young professional looking for 24/7 guidance or someone in an underserved market, you now have 100% access to elite strategies.
+The efficiency gains are massive. Traditional advisory takes about 480 minutes (a full workday); we do it in 3 minutes. That’s a 99.7% reduction in time."
+ 
+Slide 8: Feasibility & Maturity
+Time: 45 seconds
+"You might ask: is this ready now? Yes.
+We leverage Open Banking APIs (PSD2-compliant) to connect with over 200 banks across Hong Kong and Singapore. We use secure protocols like OAuth 2.0 and mTLS encryption to keep data safe.
+Technically, we’ve built this on a cloud-native microservices architecture using Kubernetes. It’s tested for 10,000 concurrent users with a 99.9% uptime SLA and less than 100ms API latency. It’s built to scale."
+ 
+Slide 9: Risk Management
+Time: 1 minute
+"Of course, in finance, safety comes first. Our 'Safety-First' guardrails include:
+1. Anti-Hallucination: We cross-reference all AI decisions with verified sources like Bloomberg and Reuters. We also have a 'Rollback' capability to reverse suspicious transactions within 5 minutes.
+
+2. Regulatory Alignment: We are built-by-design to follow HKMA’s AI governance framework and GDPR privacy standards.
+
+3. Human-in-the-Loop: As I mentioned, users can define their own limits. You can pause, modify, or cancel any operation at any time.
+We believe AI should serve humanity, not the other way around."
+ 
+Slide 10: Business Value
+Time: 45 seconds
+"FinChat is also a viable business. We offer a simple, conversational UI that hides all the back-end complexity from the user.
+Our business model is dual-stream:
+B2B: We offer a white-label 'SaaS' platform for banks and fintechs at $5,000 a month.
+
+B2C: We have a freemium model with premium features for $29 a month, plus a small transaction fee.
+
+By Year 3, we project $50 million in revenue with over 500,000 users."
+ 
+Slide 11: Conclusion
+Time: 30 seconds
+"To wrap up: The future of finance is Agentic.
+FinChat is more than a platform; it’s a financial companion. It is Agentic because it acts, it is Secure because it puts humans first, and it is Democratic because it’s for everyone.
+Are you ready to transform financial services with us? Thank you! "
+ 
+Next Step: Would you like me to generate a Q&A guide with potential questions judges might ask about this project?
+
+第 1 页：标题与介绍
+时间：45 秒
+大家好！我们是 Hachimi 团队 。今天我们非常荣幸能参加 2026 年香港金融管理局（HKMA）Agentic AI 竞赛，并向大家展示我们的项目 。我叫 [你的名字]，我的队友分别是吴思远、冯宇翔和雷庆源 。
+我们的项目名为 FinChat 。我们不只是在做一个普通的聊天机器人，我们正在通过“自主智能体编排”技术，重新定义金融服务 。我们的目标很简单：通过能思考、更能执行的 AI 智能体，为普通用户赋能 。
+ 
+第 2 页：问题陈述
+时间：1 分钟
+那么，我们要解决什么问题呢？在当下的数字金融领域，存在一个巨大的“执行缺口” 。
+首先是信息过载：市场每天产生海量数据，普通投资者往往在数据中“淹没”，却得不到真正的行动建议 。正如我们所说：“数据丰富不代表决策清晰” 。
+其次是被动交互：现在的聊天机器人只会“聊天”，不会“干活” 。它们能提供信息，但无法帮你执行决定 。没有执行力的对话，价值几乎为零 。
+最后是高门槛：复杂的理财策略往往是高净值人群的专属 。传统 AI 无法闭环操作，而这正是我们要填补的缺失环节 。
+
+ 
+第 3 页：方案概述
+时间：1 分钟
+这就引出了 FinChat —— 我们实现了从“对话”到“执行”的跨越 。
+FinChat 是一个以智能体为中心的平台 。它不仅回答问题，还能通过能够感知、推理和行动的自主智能体，编排复杂的金融工作流 。
+我们的核心理念分为三步：
+1. 意图识别：将自然语言转化为明确的金融目标 。
+2. 智能体编排：协调专业智能体进行分析和规划 。
+3. 验证执行：将决策转化为安全、合规的操作 。
+这种“推理+行动”的智能体工作流，让我们与普通的聊天机器人完全区别开来 。
+ 
+第 4 页：核心创新（多智能体协同框架）
+时间：1.5 分钟
+FinChat 是如何运作的？我们构建了一个由三个专业智能体组成的协同框架 ：
+1. 规划智能体（大脑）：负责实时市场情报 。它利用 RAG（检索增强生成）技术，整合新闻、财报和社交情绪，提供高准确度的见解 。
+2. 市场分析智能体（眼睛）：这是我们的投资组合优化引擎 。它利用 ReAct 逻辑（推理+行动）制定策略，并结合用户的风险偏好和 ESG 偏好进行个性化调整 。
+3. 执行智能体（双手）：负责安全的交易处理 。它通过 API 连接银行和券商，使用智能路由算法执行订单，并保留完整的审计日志 。
+
+ 
+第 5 页：架构与安全保障
+时间：1 分钟
+从这张架构图中可以看到，FinChat 是如何将用户的意图转化为行动的 。
+当用户提出需求（比如“保护我的科技股仓位”），编排器会驱动规划、分析和执行智能体协同工作 。最关键的是我们的安全与合规层 。
+合规守卫智能体会根据审计和 HKMA 指南对操作进行严格审核 。
+我们引入了**人工参与确认（HITL）**机制：高价值交易必须由用户手动确认，确保 AI 在人的控制下运行 。
+ 
+第 6 页：应用场景模拟
+时间：1.5 分钟
+让我们看一个实际的例子：实时财富再平衡 。
+假设市场开盘，纳斯达克因科技股业绩不佳下跌 4.2% 。用户只需说一句：“保护我的投资组合以免受科技股大跌影响” 。
+分析暴露程度：系统在 500 毫秒内扫描投资组合，发现科技股占比 35%，存在集中风险 。
+模拟策略：智能体会提供不同方案，比如将科技股比例降至 20%，或者购买 QQQ 看跌期权进行对冲 。
+执行交易：用户选择对冲方案后，系统验证资金和风险限额，随后自动下单 。
+整个过程从意图到执行只需 不到 3 分钟 。
+ 
+第 7 页：影响力与社会贡献
+时间：1 分钟
+FinChat 致力于让专业的财富管理大众化 。
+金融普惠：我们为以往无法接触到高端金融工具的零售用户提供服务 。没有最低余额限制，真正的零门槛 。
+效率飞跃：我们将决策延迟从几小时缩短到了几秒钟 。相比传统理财模式，时间缩短了 99.7% 。
+这是真正的“让金融服务于每一个人” 。
+ 
+第 8 页：可行性与成熟度
+时间：45 秒
+我们已经做好了部署准备 。
+连接性：我们利用开放银行 API，目前已连接香港、新加坡及全球 200 多家银行 。
+扩展性：采用云原生微服务架构，支持自动扩容 。
+性能指标：系统经过测试，可支持 1 万名以上并发用户，并保证 99.9% 的正常运行时间 。
+
+ 
+第 9 页：风险管理与监管
+时间：1 分钟
+在金融领域，安全是第一位的 。我们的“安全护栏”包括：
+1. 防幻觉机制：在执行前进行多步验证，并与彭博等权威数据源进行交叉比对 。
+2. 监管对齐：完全符合 HKMA 的 AI 治理框架和数据隐私条例 。
+3. 人类主导：用户可以设置自动执行或手动审批的阈值，并拥有随时暂停或取消操作的权限 。
+我们始终坚持“人控制 AI，而非 AI 替代人” 。
+ 
+第 10 页：商业价值
+时间：45 秒
+FinChat 不仅技术领先，也具备很强的市场生命力 。
+用户体验：简洁的对话界面隐藏了后端复杂的逻辑，让理财变得简单 。
+商业模式：我们有双重收入来源。B2B 方面，为金融机构提供 SaaS 平台；B2C 方面，提供每月 29 美元的会员订阅及极低的交易手续费 。
+增长预期：预计第 3 年收入可达 5000 万美元，目标用户 50 万 。
+
+ 
+第 11 页：结语
+时间：30 秒
+最后，我们相信金融的未来是“智能体化”的 。
+FinChat 不仅仅是一个平台，更是一个理财伙伴 。它将先进的智能体编排技术转化为普通人触手可及的理财能力 。
+
+它是自主的（推理并行动） 。
+它是安全的（人始终拥有主权） 。
+它是普惠的（服务于所有人） 。
+感谢大家的聆听，你们准备好一起开启金融服务的新篇章了吗？ 
